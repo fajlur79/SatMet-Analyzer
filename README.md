@@ -21,7 +21,7 @@
 - **Single Entry Point:** The entire application is managed through a single execution command.
 - **Automated Data Discovery:** The Python application automatically detects `.nc` files or extracts datasets from `.zip` archives on the fly.
 - **Smart Environment Setup:** Actively checks for the virtual environment and provides interactive prompts to initialize it seamlessly if missing.
-- **Dependency Management:** Automatically cleanly installs all required libraries (`xarray`, `pandas`, `matplotlib`, `netCDF4`).
+- **Dependency Management:** Automatically cleanly installs all required libraries (`xarray`, `pandas`, `matplotlib`, `netCDF4`, `datetime`).
 - **Dynamic Parsing:** Detects native units and performs smart conversions (e.g., automatically converting Kelvin to Celsius).
 - **Data Visualization:** Generates a statistical summary and interactive or downloadable high-resolution plots with dynamic, timestamped filenames (e.g., `_2026-08-31-23-10.png`).
 
@@ -38,12 +38,17 @@
 
 ## Installation & Usage
 
-1. **Prepare the Data:** Place your downloaded `.zip` or `.nc` dataset into the root directory of the project.
-2. **Grant Permissions:** Make the bash scripts executable by running the following command in your terminal:
+1. **Clone the Repository:**
+    ```bash
+    git clone [https://github.com/fajlur79/SatMet-Analyzer.git](https://github.com/fajlur79/SatMet-Analyzer.git)
+    cd SatMet-Analyzer
+    ```
+2. **Prepare the Data:** Place your downloaded `.zip` or `.nc` dataset into the root directory of the project.
+3. **Grant Permissions:** Make the bash scripts executable by running the following command in your terminal:
     ```bash
     chmod +x setup.sh run.sh
     ```
-3. **Run the Application:** Start the application directly. If it is your first time, it will automatically prompt you to initialize the environment:
+4. **Run the Application:** Start the application directly. If it is your first time, it will automatically prompt you to initialize the environment:
     ```bash
     ./run.sh
     ```
@@ -61,3 +66,6 @@ _Note: If you run system Python on strict environments that enforce PEP 668, glo
 ## Output
 
 The script will output a statistical summary to the console and prompt you to either view the plot interactively or save it locally. Saved plots are generated as high-resolution PNG files tagged with the current date.
+
+## License
+This project is licensed under the terms of the license found in the [LICENSE](LICENSE) file.
