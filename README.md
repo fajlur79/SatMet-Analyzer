@@ -40,7 +40,7 @@
 
 1. **Clone the Repository:**
     ```bash
-    git clone [https://github.com/fajlur79/SatMet-Analyzer.git](https://github.com/fajlur79/SatMet-Analyzer.git)
+    git clone https://github.com/fajlur79/SatMet-Analyzer.git
     cd SatMet-Analyzer
     ```
 2. **Prepare the Data:** Place your downloaded `.zip` or `.nc` dataset into the root directory of the project.
